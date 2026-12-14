@@ -2,7 +2,7 @@
 
 An end-to-end **Forensic Data Analytics & Risk Compliance Suite** built with **MySQL, Power BI (DAX), and Python** to detect financial leakage, policy violations, and vendor compliance risks across **25,000+ corporate invoices**.
 
-![Dashboard Overview](dashboard_overview.png)
+![Dashboard Overview](Dashboard_overview.png)
 
 ## Business Problem
 Enterprise procurement teams process thousands of invoices monthly, creating blind spots for financial leakage such as:
