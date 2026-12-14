@@ -1,0 +1,151 @@
+vendor_id,vendor_name,city,gstin,onboarding_risk_tier
+V001,Kaveri Systems India,Hyderabad,36AABCU5506R1Z4,Low
+V002,Indus Systems India,Gurugram,36AABCU9935R1Z2,Low
+V003,Apex Solutions Pvt Ltd,Hyderabad,36AABCU4582R1Z4,Low
+V004,Apex Enterprises,Gurugram,36AABCU9928R1Z7,Low
+V005,Pearl Technologies,Hyderabad,36AABCU3615R1Z7,Low
+V006,Deccan Enterprises,Pune,36AABCU2674R1Z2,Low
+V007,Infosys Logistics Ltd,Chennai,36AABCU5333R1Z1,Low
+V008,Nizam Systems India,Mumbai,36AABCU2291R1Z9,Low
+V009,Kaveri Logistics Ltd,Chennai,36AABCU4150R1Z2,Low
+V010,Cyberabad Technologies,Hyderabad,36AABCU4814R1Z2,Low
+V011,Surya Logistics Ltd,Bengaluru,36AABCU7065R1Z6,Low
+V012,Tech Mahindra Systems India,Chennai,INVALID_GST_PENDING,High
+V013,Kaveri Consulting LLP,Chennai,36AABCU5010R1Z3,Low
+V014,Tech Mahindra Enterprises,Gurugram,36AABCU6313R1Z1,Low
+V015,Apex Logistics Ltd,Mumbai,36AABCU5386R1Z2,Low
+V016,Pearl Logistics Ltd,Bengaluru,36AABCU9179R1Z7,Medium
+V017,Kaveri Infra Pvt Ltd,Bengaluru,36AABCU5339R1Z3,Low
+V018,Nizam Technologies,Gurugram,36AABCU8019R1Z7,Low
+V019,Deccan Infra Pvt Ltd,Hyderabad,36AABCU1771R1Z2,Low
+V020,Deccan Services,Chennai,36AABCU2040R1Z7,Low
+V021,Surya Technologies,Chennai,36AABCU1188R1Z2,Low
+V022,Nizam Technologies,Gurugram,36AABCU6573R1Z2,Low
+V023,Deccan Infra Pvt Ltd,Hyderabad,36AABCU5315R1Z9,Low
+V024,Nizam Systems India,Gurugram,36AABCU5889R1Z9,Low
+V025,Deccan Logistics Ltd,Bengaluru,36AABCU9837R1Z9,Medium
+V026,Pearl Logistics Ltd,Mumbai,36AABCU1319R1Z2,Medium
+V027,Global Technologies,Bengaluru,36AABCU1949R1Z4,Medium
+V028,Vanguard Systems India,Gurugram,36AABCU8962R1Z2,Medium
+V029,Nizam Consulting LLP,Bengaluru,36AABCU8787R1Z9,Low
+V030,Nizam Services,Bengaluru,36AABCU9835R1Z4,Low
+V031,Tata Logistics Ltd,Mumbai,36AABCU9479R1Z8,Low
+V032,Cyberabad Systems India,Pune,36AABCU1344R1Z9,Low
+V033,Cyberabad Solutions Pvt Ltd,Hyderabad,36AABCU1964R1Z4,Low
+V034,Apex Logistics Ltd,Hyderabad,36AABCU9423R1Z4,Low
+V035,Surya Enterprises,Chennai,36AABCU3167R1Z8,Low
+V036,Surya Services,Bengaluru,36AABCU2545R1Z2,Low
+V037,Infosys Services,Mumbai,36AABCU8651R1Z1,Low
+V038,Kaveri Systems India,Hyderabad,36AABCU7596R1Z6,Medium
+V039,Vanguard Enterprises,Bengaluru,36AABCU4116R1Z9,Low
+V040,Tata Consulting LLP,Pune,36AABCU8579R1Z4,Medium
+V041,Vanguard Infra Pvt Ltd,Chennai,36AABCU2604R1Z1,Low
+V042,Nizam Solutions Pvt Ltd,Hyderabad,36AABCU4872R1Z3,Low
+V043,Surya Enterprises,Mumbai,36AABCU1960R1Z3,Low
+V044,Tata Technologies,Mumbai,36AABCU5673R1Z7,Low
+V045,Indus Infra Pvt Ltd,Bengaluru,INVALID_GST_PENDING,High
+V046,Cyberabad Technologies,Bengaluru,36AABCU1958R1Z9,Low
+V047,Infosys Solutions Pvt Ltd,Hyderabad,36AABCU8811R1Z9,Medium
+V048,Nizam Consulting LLP,Hyderabad,36AABCU9320R1Z2,Medium
+V049,Vanguard Systems India,Gurugram,36AABCU4853R1Z7,Low
+V050,Global Enterprises,Chennai,36AABCU1651R1Z2,Low
+V051,Pearl Logistics Ltd,Pune,36AABCU4346R1Z6,Low
+V052,Tata Consulting LLP,Gurugram,36AABCU5915R1Z8,Low
+V053,Zenith Systems India,Hyderabad,36AABCU8508R1Z2,Low
+V054,Cyberabad Technologies,Bengaluru,36AABCU6718R1Z2,Medium
+V055,Infosys Technologies,Bengaluru,36AABCU8179R1Z9,Low
+V056,Pearl Solutions Pvt Ltd,Gurugram,36AABCU5905R1Z2,Medium
+V057,Deccan Technologies,Hyderabad,36AABCU2753R1Z9,Low
+V058,Tech Mahindra Enterprises,Gurugram,36AABCU6617R1Z4,Low
+V059,Synergy Technologies,Chennai,36AABCU9004R1Z5,Medium
+V060,Synergy Solutions Pvt Ltd,Hyderabad,36AABCU7939R1Z5,Low
+V061,Infosys Consulting LLP,Gurugram,36AABCU5291R1Z3,Low
+V062,Nizam Services,Chennai,36AABCU1158R1Z2,Low
+V063,Global Consulting LLP,Chennai,36AABCU1590R1Z6,Low
+V064,Deccan Services,Bengaluru,36AABCU1685R1Z5,Low
+V065,Global Solutions Pvt Ltd,Pune,36AABCU4441R1Z4,Low
+V066,Infosys Services,Chennai,36AABCU3532R1Z4,Medium
+V067,Zenith Consulting LLP,Mumbai,36AABCU1406R1Z3,Low
+V068,Infosys Services,Gurugram,36AABCU5065R1Z5,Low
+V069,Indus Systems India,Mumbai,36AABCU1634R1Z8,Low
+V070,Synergy Infra Pvt Ltd,Pune,36AABCU6000R1Z4,Low
+V071,Kaveri Enterprises,Mumbai,36AABCU6378R1Z5,Medium
+V072,Zenith Technologies,Pune,36AABCU9346R1Z7,Low
+V073,Synergy Logistics Ltd,Hyderabad,36AABCU2889R1Z5,Low
+V074,Tech Mahindra Solutions Pvt Ltd,Hyderabad,36AABCU8119R1Z6,Low
+V075,Infosys Services,Chennai,36AABCU9379R1Z2,Low
+V076,Pearl Enterprises,Pune,36AABCU1727R1Z7,Low
+V077,Global Enterprises,Pune,36AABCU8066R1Z2,Medium
+V078,Global Logistics Ltd,Chennai,INVALID_GST_PENDING,High
+V079,Infosys Systems India,Gurugram,36AABCU5920R1Z9,Low
+V080,Tata Logistics Ltd,Mumbai,36AABCU5844R1Z9,Low
+V081,Tata Services,Gurugram,36AABCU3851R1Z5,Low
+V082,Synergy Solutions Pvt Ltd,Pune,36AABCU5700R1Z4,Low
+V083,Pearl Logistics Ltd,Mumbai,36AABCU8238R1Z8,Low
+V084,Nizam Infra Pvt Ltd,Gurugram,36AABCU3780R1Z2,Low
+V085,Kaveri Logistics Ltd,Hyderabad,36AABCU4848R1Z5,Low
+V086,Cyberabad Consulting LLP,Hyderabad,36AABCU1757R1Z4,Medium
+V087,Pearl Systems India,Mumbai,36AABCU7790R1Z4,Low
+V088,Tata Infra Pvt Ltd,Mumbai,36AABCU4997R1Z3,Low
+V089,Apex Systems India,Mumbai,36AABCU4585R1Z3,Medium
+V090,Indus Infra Pvt Ltd,Hyderabad,36AABCU5082R1Z2,Low
+V091,Zenith Infra Pvt Ltd,Gurugram,36AABCU9702R1Z9,Low
+V092,Zenith Infra Pvt Ltd,Chennai,36AABCU9270R1Z7,Medium
+V093,Nizam Infra Pvt Ltd,Bengaluru,36AABCU8777R1Z8,Low
+V094,Cyberabad Technologies,Chennai,36AABCU8939R1Z4,Low
+V095,Vanguard Technologies,Bengaluru,36AABCU5451R1Z6,Low
+V096,Nizam Systems India,Bengaluru,36AABCU3471R1Z4,Low
+V097,Deccan Enterprises,Hyderabad,36AABCU7797R1Z7,Low
+V098,Surya Services,Hyderabad,36AABCU4388R1Z7,Low
+V099,Zenith Solutions Pvt Ltd,Chennai,36AABCU7232R1Z8,Low
+V100,Infosys Technologies,Mumbai,36AABCU7865R1Z9,Low
+V101,Nizam Enterprises,Mumbai,36AABCU4595R1Z5,Low
+V102,Apex Services,Pune,36AABCU7624R1Z3,Medium
+V103,Global Consulting LLP,Chennai,INVALID_GST_PENDING,High
+V104,Nizam Solutions Pvt Ltd,Mumbai,36AABCU1444R1Z2,Low
+V105,Deccan Infra Pvt Ltd,Bengaluru,36AABCU1823R1Z5,Low
+V106,Cyberabad Infra Pvt Ltd,Pune,36AABCU6529R1Z7,Low
+V107,Synergy Services,Pune,36AABCU2341R1Z8,Low
+V108,Nizam Solutions Pvt Ltd,Pune,36AABCU4673R1Z2,Low
+V109,Kaveri Solutions Pvt Ltd,Hyderabad,36AABCU5051R1Z4,Medium
+V110,Pearl Consulting LLP,Bengaluru,36AABCU3068R1Z8,Low
+V111,Pearl Enterprises,Mumbai,36AABCU5198R1Z6,Low
+V112,Pearl Systems India,Bengaluru,36AABCU6096R1Z2,Low
+V113,Global Technologies,Chennai,36AABCU7149R1Z7,Medium
+V114,Cyberabad Systems India,Chennai,36AABCU4978R1Z2,Low
+V115,Tech Mahindra Systems India,Chennai,36AABCU1672R1Z6,Low
+V116,Kaveri Logistics Ltd,Hyderabad,36AABCU9289R1Z6,Low
+V117,Tata Infra Pvt Ltd,Hyderabad,36AABCU8102R1Z6,Low
+V118,Synergy Infra Pvt Ltd,Gurugram,36AABCU3506R1Z7,Low
+V119,Nizam Technologies,Chennai,36AABCU9817R1Z8,Low
+V120,Synergy Technologies,Pune,36AABCU5022R1Z2,Low
+V121,Surya Enterprises,Mumbai,36AABCU7209R1Z6,Low
+V122,Synergy Logistics Ltd,Bengaluru,36AABCU8988R1Z4,Low
+V123,Tech Mahindra Logistics Ltd,Pune,36AABCU5526R1Z9,Low
+V124,Cyberabad Systems India,Bengaluru,36AABCU7658R1Z8,Low
+V125,Cyberabad Infra Pvt Ltd,Gurugram,36AABCU9041R1Z8,Low
+V126,Vanguard Technologies,Bengaluru,36AABCU7625R1Z4,Low
+V127,Pearl Logistics Ltd,Mumbai,36AABCU9698R1Z6,Low
+V128,Indus Logistics Ltd,Pune,36AABCU8434R1Z5,Low
+V129,Cyberabad Systems India,Gurugram,36AABCU4155R1Z6,Low
+V130,Nizam Consulting LLP,Bengaluru,36AABCU4545R1Z8,Low
+V131,Pearl Technologies,Hyderabad,36AABCU4180R1Z5,Low
+V132,Deccan Technologies,Hyderabad,36AABCU9751R1Z3,Low
+V133,Apex Technologies,Gurugram,36AABCU3068R1Z8,Low
+V134,Apex Technologies,Mumbai,36AABCU8843R1Z8,Low
+V135,Apex Technologies,Mumbai,36AABCU2869R1Z2,Low
+V136,Vanguard Solutions Pvt Ltd,Bengaluru,36AABCU3444R1Z5,Low
+V137,Cyberabad Systems India,Chennai,36AABCU7818R1Z4,Low
+V138,Tata Infra Pvt Ltd,Mumbai,36AABCU5871R1Z7,Low
+V139,Pearl Solutions Pvt Ltd,Chennai,INVALID_GST_PENDING,High
+V140,Indus Systems India,Bengaluru,36AABCU4457R1Z5,Low
+V141,Deccan Enterprises,Bengaluru,36AABCU2229R1Z3,Low
+V142,Surya Infra Pvt Ltd,Pune,36AABCU1534R1Z4,Low
+V143,Tech Mahindra Infra Pvt Ltd,Hyderabad,36AABCU4824R1Z5,Low
+V144,Kaveri Enterprises,Mumbai,36AABCU2880R1Z9,Low
+V145,Deccan Technologies,Bengaluru,36AABCU2169R1Z1,Low
+V146,Tech Mahindra Technologies,Mumbai,36AABCU3037R1Z8,Low
+V147,Indus Services,Pune,36AABCU9199R1Z9,Low
+V148,Vanguard Solutions Pvt Ltd,Mumbai,36AABCU6280R1Z5,Low
+V149,Cyberabad Solutions Pvt Ltd,Gurugram,36AABCU5415R1Z1,Low
+V150,Deccan Infra Pvt Ltd,Chennai,36AABCU8245R1Z5,Low

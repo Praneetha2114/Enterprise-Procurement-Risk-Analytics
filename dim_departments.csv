@@ -1,0 +1,7 @@
+dept_id,dept_name,cost_center,approval_limit
+D01,IT Infrastructure,CC-101,50000
+D02,Cloud & Operations,CC-102,50000
+D03,HR & Talent,CC-103,30000
+D04,Marketing & Events,CC-104,40000
+D05,Facilities & Admin,CC-105,25000
+D06,Finance & Legal,CC-106,50000

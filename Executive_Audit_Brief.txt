@@ -1,0 +1,19 @@
+====================================================================
+EXECUTIVE INTERNAL AUDIT & COMPLIANCE BRIEF (FY 2025)
+====================================================================
+• Total Procurement Spend Audited: ₹589,202,916.65 across 25,000 invoices
+• Total Flagged Risk / Leakage:    ₹37,718,179.22 (6.40% of total spend)
+• Total Anomalous Transactions:    1,179 flagged for manual review
+
+KEY COMPLIANCE FINDINGS:
+1. Threshold Structuring: Detected 150 split invoices clustered just 
+   below the ₹50,000 manager approval limit, primarily concentrated in IT Infrastructure.
+2. Tax & Vendor Onboarding Risk: Identified 5 active vendors operating with 
+   unverified/invalid GSTIN credentials, exposing the firm to input tax credit disallowance.
+3. Internal Control Overrides: Flagged 200 high-value invoices approved 
+   outside standard business hours (Saturdays/Sundays).
+
+RECOMMENDED ACTION:
+Enforce automated ERP hard-stops on split-day vendor billing and block disbursements 
+to vendors lacking verified GSTIN status prior to PO generation.
+====================================================================
